@@ -1,0 +1,42 @@
+# Core Framework
+streamlit
+
+# Data Processing
+pandas
+numpy
+
+# Visualization
+plotly
+
+# Document Processing
+PyPDF2
+python-docx
+openpyxl
+
+# Email Support
+# Built-in Python libraries (smtplib, imaplib, email) - no installation needed
+
+# AI & NLP (Optional - for advanced features)
+langchain
+langchain-openai
+langchain-community
+faiss-cpu
+openai
+
+# Language Support
+langdetect
+deep-translator
+
+# Web Scraping (Optional)
+requests
+beautifulsoup4
+
+# OCR Support (Optional)
+pytesseract
+Pillow
+
+# Machine Learning (Optional)
+scikit-learn
+
+# Database
+# sqlite3 is built-in with Python - no installation needed
